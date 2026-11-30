@@ -329,6 +329,44 @@
         ],
         "strategy": "breakout"
       }
+    ],
+    "ebeb8b21e7ea4cd6888543a0c735f94155e0cdb145fa770dc5b77cecfb38b08c": [
+      {
+        "frozen_params": {
+          "fast": 40,
+          "slow": 200
+        },
+        "run_id": "quant-foundry-20261130T192558Z-02c90231-a1",
+        "span": [
+          "2019-08-23",
+          "2020-10-19"
+        ],
+        "strategy": "trend"
+      },
+      {
+        "frozen_params": {
+          "entry_z": 1.5,
+          "lookback": 40
+        },
+        "run_id": "quant-foundry-20261130T192558Z-02c90231-a1",
+        "span": [
+          "2019-08-23",
+          "2020-10-19"
+        ],
+        "strategy": "meanrev"
+      },
+      {
+        "frozen_params": {
+          "N": 55,
+          "k": 1.0
+        },
+        "run_id": "quant-foundry-20261130T192558Z-02c90231-a1",
+        "span": [
+          "2019-08-23",
+          "2020-10-19"
+        ],
+        "strategy": "breakout"
+      }
     ]
   }
 }
