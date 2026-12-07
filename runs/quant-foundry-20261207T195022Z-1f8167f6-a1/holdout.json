@@ -1,0 +1,73 @@
+{
+  "evaluations": [
+    {
+      "frozen_params": {
+        "fast": 40,
+        "slow": 200
+      },
+      "metrics": {
+        "cagr": 0.001959571806,
+        "days": 302,
+        "exposure": 0.7540604882,
+        "fees_paid": 71.70928851,
+        "max_drawdown": -0.09042231363,
+        "round_trips": 14,
+        "sharpe": 0.07236037163,
+        "slippage_paid": 358.5466088,
+        "total_return": 0.002348832026,
+        "trades": 52,
+        "turnover": 7.382420674,
+        "volatility": 0.1094638088
+      },
+      "strategy": "trend"
+    },
+    {
+      "frozen_params": {
+        "entry_z": 1.5,
+        "lookback": 40
+      },
+      "metrics": {
+        "cagr": 0.05818523738,
+        "days": 302,
+        "exposure": 0.4039520564,
+        "fees_paid": 163.7947888,
+        "max_drawdown": -0.05012535477,
+        "round_trips": 31,
+        "sharpe": 0.7174067791,
+        "slippage_paid": 818.975943,
+        "total_return": 0.07012633368,
+        "trades": 74,
+        "turnover": 15.66162015,
+        "volatility": 0.08370059099
+      },
+      "strategy": "meanrev"
+    },
+    {
+      "frozen_params": {
+        "N": 55,
+        "k": 1.0
+      },
+      "metrics": {
+        "cagr": 0.1393849017,
+        "days": 302,
+        "exposure": 0.4248162944,
+        "fees_paid": 32.87623674,
+        "max_drawdown": -0.05622749876,
+        "round_trips": 6,
+        "sharpe": 1.429887362,
+        "slippage_paid": 164.3854647,
+        "total_return": 0.16926944,
+        "trades": 23,
+        "turnover": 3.040241088,
+        "volatility": 0.09438126125
+      },
+      "strategy": "breakout"
+    }
+  ],
+  "sealed": true,
+  "selection_frozen_before_holdout": true,
+  "span": [
+    "2019-08-23",
+    "2020-10-19"
+  ]
+}
