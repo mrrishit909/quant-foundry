@@ -1,23 +1,23 @@
 {
-  "completed_at": "2026-11-30T19:26:28Z",
-  "input_manifest_hash": "sha256:9c60de55c7565719d2c9579236284ecbfd2f37808a7643868ee64e43e582f1f2",
+  "completed_at": "2026-12-07T19:51:02Z",
+  "input_manifest_hash": "sha256:6674a6c42f36bc1d114738cc8fd6bd02354530b14bcf65e43a1285be8bf42c4f",
   "result_paths": [
-    "runs/quant-foundry-20261130T192558Z-02c90231-a1/assumptions.json",
-    "runs/quant-foundry-20261130T192558Z-02c90231-a1/benchmarks.json",
-    "runs/quant-foundry-20261130T192558Z-02c90231-a1/checks.json",
-    "runs/quant-foundry-20261130T192558Z-02c90231-a1/data_quality.json",
-    "runs/quant-foundry-20261130T192558Z-02c90231-a1/dataset.csv.gz",
-    "runs/quant-foundry-20261130T192558Z-02c90231-a1/equity.csv",
-    "runs/quant-foundry-20261130T192558Z-02c90231-a1/experiments.csv",
-    "runs/quant-foundry-20261130T192558Z-02c90231-a1/holdout.json",
-    "runs/quant-foundry-20261130T192558Z-02c90231-a1/manifest.json",
-    "runs/quant-foundry-20261130T192558Z-02c90231-a1/report.md",
-    "runs/quant-foundry-20261130T192558Z-02c90231-a1/results.json",
-    "runs/quant-foundry-20261130T192558Z-02c90231-a1/sensitivity.json",
-    "runs/quant-foundry-20261130T192558Z-02c90231-a1/strategies.json",
-    "runs/quant-foundry-20261130T192558Z-02c90231-a1/trades.csv",
-    "runs/quant-foundry-20261130T192558Z-02c90231-a1/walkforward.json",
-    "runs/quant-foundry-20261130T192558Z-02c90231-a1/holdout_audit.json"
+    "runs/quant-foundry-20261207T195022Z-1f8167f6-a1/assumptions.json",
+    "runs/quant-foundry-20261207T195022Z-1f8167f6-a1/benchmarks.json",
+    "runs/quant-foundry-20261207T195022Z-1f8167f6-a1/checks.json",
+    "runs/quant-foundry-20261207T195022Z-1f8167f6-a1/data_quality.json",
+    "runs/quant-foundry-20261207T195022Z-1f8167f6-a1/dataset.csv.gz",
+    "runs/quant-foundry-20261207T195022Z-1f8167f6-a1/equity.csv",
+    "runs/quant-foundry-20261207T195022Z-1f8167f6-a1/experiments.csv",
+    "runs/quant-foundry-20261207T195022Z-1f8167f6-a1/holdout.json",
+    "runs/quant-foundry-20261207T195022Z-1f8167f6-a1/manifest.json",
+    "runs/quant-foundry-20261207T195022Z-1f8167f6-a1/report.md",
+    "runs/quant-foundry-20261207T195022Z-1f8167f6-a1/results.json",
+    "runs/quant-foundry-20261207T195022Z-1f8167f6-a1/sensitivity.json",
+    "runs/quant-foundry-20261207T195022Z-1f8167f6-a1/strategies.json",
+    "runs/quant-foundry-20261207T195022Z-1f8167f6-a1/trades.csv",
+    "runs/quant-foundry-20261207T195022Z-1f8167f6-a1/walkforward.json",
+    "runs/quant-foundry-20261207T195022Z-1f8167f6-a1/holdout_audit.json"
   ],
-  "run_id": "quant-foundry-20261130T192558Z-02c90231-a1"
+  "run_id": "quant-foundry-20261207T195022Z-1f8167f6-a1"
 }
