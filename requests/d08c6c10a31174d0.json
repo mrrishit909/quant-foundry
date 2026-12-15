@@ -1,0 +1,12 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "run_id": "quant-foundry-20261215T020039Z-d08c6c10-a1",
+      "status": "running"
+    }
+  ],
+  "latest_status": "running",
+  "params_hash": "sha256:a936a39a89a18b7be2b2942358810973c4730887a60b641b9a749d503f2538d4",
+  "request_id": "d08c6c10a31174d0"
+}
