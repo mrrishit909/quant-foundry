@@ -1,0 +1,30 @@
+{
+  "dataset_sha256": "07e0b67cff380ab9c9987860b050d0b8491d904a2cab3184b62aa8f970f9cd42",
+  "holdout_span": [
+    "2019-08-23",
+    "2020-10-19"
+  ],
+  "strategies": [
+    {
+      "contaminated": false,
+      "prior_evaluations": 0,
+      "prior_runs": [],
+      "reasons": [],
+      "strategy": "trend"
+    },
+    {
+      "contaminated": false,
+      "prior_evaluations": 0,
+      "prior_runs": [],
+      "reasons": [],
+      "strategy": "meanrev"
+    },
+    {
+      "contaminated": false,
+      "prior_evaluations": 0,
+      "prior_runs": [],
+      "reasons": [],
+      "strategy": "breakout"
+    }
+  ]
+}

@@ -2,14 +2,14 @@
   "runs": [
     {
       "attempt": 1,
-      "completed_at": null,
+      "completed_at": "2026-12-15T02:01:15Z",
       "created_at": "2026-12-15T02:00:39Z",
-      "headline": null,
+      "headline": "All 3 strategies were rejected on this synthetic dataset: no strategy cleared every out-of-sample, significance, benchmark, holdout, stability and round-trip check.",
       "issue": null,
       "request_id": "d08c6c10a31174d0",
       "run_id": "quant-foundry-20261215T020039Z-d08c6c10-a1",
       "source": "schedule",
-      "status": "running"
+      "status": "completed"
     },
     {
       "attempt": 1,

@@ -1,10 +1,12 @@
 {
   "attempt": 1,
-  "completed_at": null,
+  "completed_at": "2026-12-15T02:01:15Z",
   "created_at": "2026-12-15T02:00:39Z",
   "error_summary": null,
-  "evidence_paths": [],
-  "input_manifest_hash": null,
+  "evidence_paths": [
+    "https://github.com/mrrishit909/quant-foundry/actions/runs/49443072704"
+  ],
+  "input_manifest_hash": "sha256:897dd5517860004861360025b32910abe2434821c6a08f4bf9394dc54aed8417",
   "parent_run_id": null,
   "project": "quant-foundry",
   "request_id": "d08c6c10a31174d0",
@@ -18,14 +20,31 @@
       "usd": null,
       "used": false
     },
-    "output_bytes": null,
-    "wall_seconds": null
+    "output_bytes": 396833,
+    "wall_seconds": 36.0
   },
-  "result_paths": [],
+  "result_paths": [
+    "runs/quant-foundry-20261215T020039Z-d08c6c10-a1/assumptions.json",
+    "runs/quant-foundry-20261215T020039Z-d08c6c10-a1/benchmarks.json",
+    "runs/quant-foundry-20261215T020039Z-d08c6c10-a1/checks.json",
+    "runs/quant-foundry-20261215T020039Z-d08c6c10-a1/data_quality.json",
+    "runs/quant-foundry-20261215T020039Z-d08c6c10-a1/dataset.csv.gz",
+    "runs/quant-foundry-20261215T020039Z-d08c6c10-a1/equity.csv",
+    "runs/quant-foundry-20261215T020039Z-d08c6c10-a1/experiments.csv",
+    "runs/quant-foundry-20261215T020039Z-d08c6c10-a1/holdout.json",
+    "runs/quant-foundry-20261215T020039Z-d08c6c10-a1/manifest.json",
+    "runs/quant-foundry-20261215T020039Z-d08c6c10-a1/report.md",
+    "runs/quant-foundry-20261215T020039Z-d08c6c10-a1/results.json",
+    "runs/quant-foundry-20261215T020039Z-d08c6c10-a1/sensitivity.json",
+    "runs/quant-foundry-20261215T020039Z-d08c6c10-a1/strategies.json",
+    "runs/quant-foundry-20261215T020039Z-d08c6c10-a1/trades.csv",
+    "runs/quant-foundry-20261215T020039Z-d08c6c10-a1/walkforward.json",
+    "runs/quant-foundry-20261215T020039Z-d08c6c10-a1/holdout_audit.json"
+  ],
   "run_id": "quant-foundry-20261215T020039Z-d08c6c10-a1",
   "schema_version": "1.0",
   "source_commit": "cf012dc2d32a01cab82c65f3d1f6cb6f153273f5",
   "started_at": "2026-12-15T02:00:39Z",
-  "status": "running",
+  "status": "completed",
   "workflow_run_id": 49443072704
 }

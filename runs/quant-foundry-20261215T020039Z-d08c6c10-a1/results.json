@@ -1,0 +1,208 @@
+{
+  "benchmarks": {
+    "buyhold": {
+      "holdout": {
+        "cagr": -0.0004308503853,
+        "days": 302,
+        "exposure": 0.9961725444,
+        "fees_paid": 19.9847555,
+        "max_drawdown": -0.1013535439,
+        "round_trips": 6,
+        "sharpe": 0.06044334327,
+        "slippage_paid": 99.92379455,
+        "total_return": -0.0005163145005,
+        "trades": 12,
+        "turnover": 1.993305735,
+        "volatility": 0.127961407
+      },
+      "oos": {
+        "cagr": 0.0624219514,
+        "days": 504,
+        "exposure": 0.9982339767,
+        "fees_paid": 9.980442918,
+        "max_drawdown": -0.1481541269,
+        "round_trips": 0,
+        "sharpe": 0.5897997329,
+        "slippage_paid": 49.87727595,
+        "total_return": 0.1287404028,
+        "trades": 6,
+        "turnover": 0.9980442918,
+        "volatility": 0.1135932899
+      }
+    },
+    "cash": {
+      "holdout": {
+        "cagr": 0.0,
+        "days": 302,
+        "exposure": 0.0,
+        "fees_paid": 0.0,
+        "max_drawdown": 0.0,
+        "round_trips": 0,
+        "sharpe": 0.0,
+        "slippage_paid": 0.0,
+        "total_return": 0.0,
+        "trades": 0,
+        "turnover": 0.0,
+        "volatility": 0.0
+      },
+      "oos": {
+        "cagr": 0.0,
+        "days": 504,
+        "exposure": 0.0,
+        "fees_paid": 0.0,
+        "max_drawdown": 0.0,
+        "round_trips": 0,
+        "sharpe": 0.0,
+        "slippage_paid": 0.0,
+        "total_return": 0.0,
+        "trades": 0,
+        "turnover": 0.0,
+        "volatility": 0.0
+      }
+    }
+  },
+  "generated_by": "quantfoundry 1.0.0",
+  "strategies": [
+    {
+      "chosen_rank": 1,
+      "frozen_params": {
+        "fast": 40,
+        "slow": 50
+      },
+      "holdout_metrics": {
+        "cagr": 0.01620444071,
+        "days": 302,
+        "exposure": 0.6607329095,
+        "fees_paid": 164.7082451,
+        "max_drawdown": -0.1191155287,
+        "round_trips": 30,
+        "sharpe": 0.1964844632,
+        "slippage_paid": 823.5419589,
+        "total_return": 0.01945069196,
+        "trades": 118,
+        "turnover": 16.08704205,
+        "volatility": 0.1159066714
+      },
+      "id": "trend",
+      "name": "Trend following (SMA crossover)",
+      "oos_metrics": {
+        "cagr": 0.1164552723,
+        "days": 504,
+        "exposure": 0.7309610909,
+        "fees_paid": 223.7548644,
+        "max_drawdown": -0.1080470779,
+        "round_trips": 33,
+        "sharpe": 1.066446204,
+        "slippage_paid": 1118.707205,
+        "total_return": 0.246472375,
+        "trades": 185,
+        "turnover": 21.59707194,
+        "volatility": 0.1088537728
+      },
+      "oos_t_stat": 1.508182686,
+      "reasons": [
+        "OOS Sharpe t-statistic 1.508 is below the 2.0 significance bar (504 out-of-sample days)",
+        "Parameter stability 0.22 is below the 0.30 bar (2 of 9 combos within 0.5 Sharpe of the best)"
+      ],
+      "stability": 0.2222222222,
+      "verdict": "rejected"
+    },
+    {
+      "chosen_rank": 4,
+      "frozen_params": {
+        "entry_z": 2.0,
+        "lookback": 40
+      },
+      "holdout_metrics": {
+        "cagr": 0.1968916196,
+        "days": 302,
+        "exposure": 0.3532435255,
+        "fees_paid": 150.9855317,
+        "max_drawdown": -0.06943753916,
+        "round_trips": 27,
+        "sharpe": 1.790995838,
+        "slippage_paid": 754.9338937,
+        "total_return": 0.2403432707,
+        "trades": 62,
+        "turnover": 13.82806308,
+        "volatility": 0.1033539683
+      },
+      "id": "meanrev",
+      "name": "Mean reversion (z-score)",
+      "oos_metrics": {
+        "cagr": 0.01262594706,
+        "days": 504,
+        "exposure": 0.2807409456,
+        "fees_paid": 230.5693174,
+        "max_drawdown": -0.205589966,
+        "round_trips": 40,
+        "sharpe": 0.1900789741,
+        "slippage_paid": 1152.800298,
+        "total_return": 0.02541130866,
+        "trades": 123,
+        "turnover": 22.74751261,
+        "volatility": 0.08499490591
+      },
+      "oos_t_stat": 0.2688122631,
+      "reasons": [
+        "OOS Sharpe 0.190 does not clear the 0.30 bar",
+        "OOS Sharpe t-statistic 0.269 is below the 2.0 significance bar (504 out-of-sample days)",
+        "OOS Sharpe 0.190 does not beat buy-and-hold OOS Sharpe 0.590",
+        "Parameter stability 0.11 is below the 0.30 bar (1 of 9 combos within 0.5 Sharpe of the best)"
+      ],
+      "stability": 0.1111111111,
+      "verdict": "rejected"
+    },
+    {
+      "chosen_rank": 2,
+      "frozen_params": {
+        "N": 100,
+        "k": 1.0
+      },
+      "holdout_metrics": {
+        "cagr": -0.01207105037,
+        "days": 302,
+        "exposure": 0.2210585359,
+        "fees_paid": 14.5690124,
+        "max_drawdown": -0.0493380213,
+        "round_trips": 3,
+        "sharpe": -0.1826197587,
+        "slippage_paid": 72.84472265,
+        "total_return": -0.01444872035,
+        "trades": 8,
+        "turnover": 1.490979515,
+        "volatility": 0.05748156171
+      },
+      "id": "breakout",
+      "name": "Volatility breakout",
+      "oos_metrics": {
+        "cagr": -0.000839180207,
+        "days": 504,
+        "exposure": 0.4048735022,
+        "fees_paid": 135.438599,
+        "max_drawdown": -0.1094746669,
+        "round_trips": 23,
+        "sharpe": 0.03037054519,
+        "slippage_paid": 677.1432277,
+        "total_return": -0.001677656191,
+        "trades": 88,
+        "turnover": 13.76127515,
+        "volatility": 0.08163113265
+      },
+      "oos_t_stat": 0.04295043691,
+      "reasons": [
+        "OOS Sharpe 0.030 does not clear the 0.30 bar",
+        "OOS Sharpe t-statistic 0.043 is below the 2.0 significance bar (504 out-of-sample days)",
+        "OOS Sharpe 0.030 does not beat buy-and-hold OOS Sharpe 0.590",
+        "Holdout total return -1.44% (liquidated at the final close) is not positive"
+      ],
+      "stability": 0.5555555556,
+      "verdict": "rejected"
+    }
+  ],
+  "summary": {
+    "accepted": 0,
+    "headline": "All 3 strategies were rejected on this synthetic dataset: no strategy cleared every out-of-sample, significance, benchmark, holdout, stability and round-trip check.",
+    "rejected": 3
+  }
+}
