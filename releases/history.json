@@ -1,6 +1,13 @@
 {
   "releases": [
     {
+      "created_at": "2026-12-21T15:43:46Z",
+      "release_id": "quant-foundry-20261221T154346Z-baa53ba",
+      "run_id": "quant-foundry-20261221T154008Z-c3328f13-a1",
+      "source_commit": "baa53ba1be14950b274f52224a28aa2c126e42b4",
+      "status": "released"
+    },
+    {
       "created_at": "2026-12-15T02:04:16Z",
       "release_id": "quant-foundry-20261215T020416Z-cf012dc",
       "run_id": "quant-foundry-20261215T020039Z-d08c6c10-a1",

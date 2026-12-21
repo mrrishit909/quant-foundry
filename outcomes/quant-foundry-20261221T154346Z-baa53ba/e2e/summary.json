@@ -1,0 +1,189 @@
+{
+  "target": "https://mrrishit909.github.io/quant-foundry/",
+  "status": "passed",
+  "passed": 30,
+  "failed": 0,
+  "skipped": 0,
+  "tests": [
+    {
+      "title": "report: verdict, chart, comparison, no overflow, accessible",
+      "project": "tablet-768",
+      "status": "passed",
+      "duration": 5466
+    },
+    {
+      "title": "report: verdict, chart, comparison, no overflow, accessible",
+      "project": "mobile-390",
+      "status": "passed",
+      "duration": 6683
+    },
+    {
+      "title": "deep link: strategy dossier, ledger filter and pagination, parameter explorer",
+      "project": "tablet-768",
+      "status": "passed",
+      "duration": 3578
+    },
+    {
+      "title": "chart: legend toggles a series and the keyboard crosshair reads values",
+      "project": "tablet-768",
+      "status": "passed",
+      "duration": 1730
+    },
+    {
+      "title": "deep link: strategy dossier, ledger filter and pagination, parameter explorer",
+      "project": "mobile-390",
+      "status": "passed",
+      "duration": 4176
+    },
+    {
+      "title": "controls: disclosure expands, cost sliders recompute, reset restores",
+      "project": "tablet-768",
+      "status": "passed",
+      "duration": 2226
+    },
+    {
+      "title": "chart: legend toggles a series and the keyboard crosshair reads values",
+      "project": "mobile-390",
+      "status": "passed",
+      "duration": 2643
+    },
+    {
+      "title": "controls: disclosure expands, cost sliders recompute, reset restores",
+      "project": "mobile-390",
+      "status": "passed",
+      "duration": 1999
+    },
+    {
+      "title": "navigation: current page state, runs ledger, back button, request link",
+      "project": "tablet-768",
+      "status": "passed",
+      "duration": 3830
+    },
+    {
+      "title": "navigation: current page state, runs ledger, back button, request link",
+      "project": "mobile-390",
+      "status": "passed",
+      "duration": 4390
+    },
+    {
+      "title": "dark theme: report and request pages stay accessible",
+      "project": "tablet-768",
+      "status": "passed",
+      "duration": 5452
+    },
+    {
+      "title": "keyboard: skip link and visible focus",
+      "project": "tablet-768",
+      "status": "passed",
+      "duration": 799
+    },
+    {
+      "title": "reduced motion: no running animations and content fully visible",
+      "project": "tablet-768",
+      "status": "passed",
+      "duration": 876
+    },
+    {
+      "title": "dark theme: report and request pages stay accessible",
+      "project": "mobile-390",
+      "status": "passed",
+      "duration": 4683
+    },
+    {
+      "title": "keyboard: skip link and visible focus",
+      "project": "mobile-390",
+      "status": "passed",
+      "duration": 1073
+    },
+    {
+      "title": "reduced motion: no running animations and content fully visible",
+      "project": "mobile-390",
+      "status": "passed",
+      "duration": 1548
+    },
+    {
+      "title": "states: loading, empty, error with retry, stale",
+      "project": "tablet-768",
+      "status": "passed",
+      "duration": 3550
+    },
+    {
+      "title": "compare: two runs side by side, or an explanation when only one exists",
+      "project": "tablet-768",
+      "status": "passed",
+      "duration": 650
+    },
+    {
+      "title": "states: loading, empty, error with retry, stale",
+      "project": "mobile-390",
+      "status": "passed",
+      "duration": 3174
+    },
+    {
+      "title": "compare: two runs side by side, or an explanation when only one exists",
+      "project": "mobile-390",
+      "status": "passed",
+      "duration": 675
+    },
+    {
+      "title": "report: verdict, chart, comparison, no overflow, accessible",
+      "project": "desktop-1440",
+      "status": "passed",
+      "duration": 5061
+    },
+    {
+      "title": "deep link: strategy dossier, ledger filter and pagination, parameter explorer",
+      "project": "desktop-1440",
+      "status": "passed",
+      "duration": 2695
+    },
+    {
+      "title": "chart: legend toggles a series and the keyboard crosshair reads values",
+      "project": "desktop-1440",
+      "status": "passed",
+      "duration": 1567
+    },
+    {
+      "title": "controls: disclosure expands, cost sliders recompute, reset restores",
+      "project": "desktop-1440",
+      "status": "passed",
+      "duration": 1339
+    },
+    {
+      "title": "navigation: current page state, runs ledger, back button, request link",
+      "project": "desktop-1440",
+      "status": "passed",
+      "duration": 2098
+    },
+    {
+      "title": "dark theme: report and request pages stay accessible",
+      "project": "desktop-1440",
+      "status": "passed",
+      "duration": 3819
+    },
+    {
+      "title": "keyboard: skip link and visible focus",
+      "project": "desktop-1440",
+      "status": "passed",
+      "duration": 659
+    },
+    {
+      "title": "reduced motion: no running animations and content fully visible",
+      "project": "desktop-1440",
+      "status": "passed",
+      "duration": 752
+    },
+    {
+      "title": "states: loading, empty, error with retry, stale",
+      "project": "desktop-1440",
+      "status": "passed",
+      "duration": 2330
+    },
+    {
+      "title": "compare: two runs side by side, or an explanation when only one exists",
+      "project": "desktop-1440",
+      "status": "passed",
+      "duration": 418
+    }
+  ]
+}
