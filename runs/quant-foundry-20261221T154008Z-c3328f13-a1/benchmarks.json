@@ -1,0 +1,88 @@
+{
+  "buyhold": {
+    "description": "equal-weight (1/n) buy-and-hold of every symbol, bought at the first open of the span with the same fee and slippage, never rebalanced; in the holdout it is sold at the final close like the strategies",
+    "holdout": {
+      "metrics": {
+        "cagr": -0.09947017535,
+        "days": 302,
+        "exposure": 0.9870521318,
+        "fees_paid": 18.63593451,
+        "max_drawdown": -0.2658865433,
+        "round_trips": 6,
+        "sharpe": -0.7276517779,
+        "slippage_paid": 93.17675055,
+        "total_return": -0.1179972359,
+        "trades": 12,
+        "turnover": 1.97554361,
+        "volatility": 0.1320197813
+      },
+      "span": [
+        "2019-08-23",
+        "2020-10-19"
+      ]
+    },
+    "oos": {
+      "metrics": {
+        "cagr": 0.3311046235,
+        "days": 504,
+        "exposure": 0.9933700563,
+        "fees_paid": 9.915649417,
+        "max_drawdown": -0.07725873247,
+        "round_trips": 0,
+        "sharpe": 1.941081088,
+        "slippage_paid": 49.55347035,
+        "total_return": 0.7718395188,
+        "trades": 6,
+        "turnover": 0.9915649417,
+        "volatility": 0.153476657
+      },
+      "span": [
+        "2017-09-18",
+        "2019-08-22"
+      ]
+    }
+  },
+  "cash": {
+    "description": "100,000 in cash earning 0 for the whole span",
+    "holdout": {
+      "metrics": {
+        "cagr": 0.0,
+        "days": 302,
+        "exposure": 0.0,
+        "fees_paid": 0.0,
+        "max_drawdown": 0.0,
+        "round_trips": 0,
+        "sharpe": 0.0,
+        "slippage_paid": 0.0,
+        "total_return": 0.0,
+        "trades": 0,
+        "turnover": 0.0,
+        "volatility": 0.0
+      },
+      "span": [
+        "2019-08-23",
+        "2020-10-19"
+      ]
+    },
+    "oos": {
+      "metrics": {
+        "cagr": 0.0,
+        "days": 504,
+        "exposure": 0.0,
+        "fees_paid": 0.0,
+        "max_drawdown": 0.0,
+        "round_trips": 0,
+        "sharpe": 0.0,
+        "slippage_paid": 0.0,
+        "total_return": 0.0,
+        "trades": 0,
+        "turnover": 0.0,
+        "volatility": 0.0
+      },
+      "span": [
+        "2017-09-18",
+        "2019-08-22"
+      ]
+    }
+  }
+}

@@ -3,10 +3,10 @@
     {
       "attempt": 1,
       "run_id": "quant-foundry-20261221T154008Z-c3328f13-a1",
-      "status": "running"
+      "status": "completed"
     }
   ],
-  "latest_status": "running",
+  "latest_status": "completed",
   "params_hash": "sha256:e304e20580fb81c223e1cb0cdb2c3c660c95c34d269739de238c8e5ec409dbe4",
   "request_id": "c3328f130acae40a"
 }

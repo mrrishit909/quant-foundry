@@ -1,0 +1,586 @@
+{
+  "strategies": {
+    "breakout": {
+      "best_oos_sharpe": 1.512248747,
+      "chosen_rank": 6,
+      "combos": [
+        {
+          "metrics": {
+            "cagr": 0.1624623148,
+            "days": 504,
+            "exposure": 0.5856903332,
+            "fees_paid": 262.5460787,
+            "max_drawdown": -0.1650769867,
+            "round_trips": 44,
+            "sharpe": 1.079900103,
+            "slippage_paid": 1312.657227,
+            "total_return": 0.3513186334,
+            "trades": 184,
+            "turnover": 25.55784709,
+            "volatility": 0.1497983327
+          },
+          "params": {
+            "N": 20,
+            "k": 0.0
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.1530861269,
+            "days": 504,
+            "exposure": 0.4277919768,
+            "fees_paid": 188.2925534,
+            "max_drawdown": -0.1233497861,
+            "round_trips": 32,
+            "sharpe": 1.180175017,
+            "slippage_paid": 941.4075794,
+            "total_return": 0.329607616,
+            "trades": 120,
+            "turnover": 18.36648305,
+            "volatility": 0.1276039497
+          },
+          "params": {
+            "N": 20,
+            "k": 0.5
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.07968981249,
+            "days": 504,
+            "exposure": 0.2628273983,
+            "fees_paid": 113.4582955,
+            "max_drawdown": -0.1768017283,
+            "round_trips": 20,
+            "sharpe": 0.7201366677,
+            "slippage_paid": 567.2548104,
+            "total_return": 0.1657300912,
+            "trades": 63,
+            "turnover": 11.42490552,
+            "volatility": 0.1157437309
+          },
+          "params": {
+            "N": 20,
+            "k": 1.0
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.1581555512,
+            "days": 504,
+            "exposure": 0.6512723404,
+            "fees_paid": 143.5307472,
+            "max_drawdown": -0.1745240193,
+            "round_trips": 24,
+            "sharpe": 0.9862998461,
+            "slippage_paid": 717.5992253,
+            "total_return": 0.3413242808,
+            "trades": 105,
+            "turnover": 13.94025255,
+            "volatility": 0.162200704
+          },
+          "params": {
+            "N": 55,
+            "k": 0.0
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.07973282012,
+            "days": 504,
+            "exposure": 0.5491598958,
+            "fees_paid": 127.232542,
+            "max_drawdown": -0.2088167633,
+            "round_trips": 22,
+            "sharpe": 0.5733248366,
+            "slippage_paid": 636.1262746,
+            "total_return": 0.1658229628,
+            "trades": 93,
+            "turnover": 12.68745555,
+            "volatility": 0.1546080545
+          },
+          "params": {
+            "N": 55,
+            "k": 0.5
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.1441459962,
+            "days": 504,
+            "exposure": 0.4636632755,
+            "fees_paid": 85.88317333,
+            "max_drawdown": -0.2072101729,
+            "round_trips": 15,
+            "sharpe": 0.9594772563,
+            "slippage_paid": 429.3924773,
+            "total_return": 0.3090700606,
+            "trades": 55,
+            "turnover": 8.557743681,
+            "volatility": 0.1524526232
+          },
+          "params": {
+            "N": 55,
+            "k": 1.0
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.2007490431,
+            "days": 504,
+            "exposure": 0.8184452997,
+            "fees_paid": 106.3837175,
+            "max_drawdown": -0.1963430352,
+            "round_trips": 14,
+            "sharpe": 1.100414757,
+            "slippage_paid": 531.8653134,
+            "total_return": 0.4417982645,
+            "trades": 86,
+            "turnover": 10.36110142,
+            "volatility": 0.1811536109
+          },
+          "params": {
+            "N": 100,
+            "k": 0.0
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.1550970163,
+            "days": 504,
+            "exposure": 0.7616817009,
+            "fees_paid": 97.30357358,
+            "max_drawdown": -0.2092150584,
+            "round_trips": 14,
+            "sharpe": 0.9001622976,
+            "slippage_paid": 486.477517,
+            "total_return": 0.334249117,
+            "trades": 79,
+            "turnover": 9.655071048,
+            "volatility": 0.1776768624
+          },
+          "params": {
+            "N": 100,
+            "k": 0.5
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.259961156,
+            "days": 504,
+            "exposure": 0.5919060028,
+            "fees_paid": 58.97252669,
+            "max_drawdown": -0.2125405746,
+            "round_trips": 8,
+            "sharpe": 1.512248747,
+            "slippage_paid": 294.831988,
+            "total_return": 0.5875021147,
+            "trades": 33,
+            "turnover": 5.653526224,
+            "volatility": 0.1614509843
+          },
+          "params": {
+            "N": 100,
+            "k": 1.0
+          }
+        }
+      ],
+      "frozen_params": {
+        "N": 55,
+        "k": 1.0
+      },
+      "grid_size": 9,
+      "stability": 0.4444444444,
+      "tolerance": 0.5,
+      "within_tolerance": 4
+    },
+    "meanrev": {
+      "best_oos_sharpe": 1.009056227,
+      "chosen_rank": 5,
+      "combos": [
+        {
+          "metrics": {
+            "cagr": 0.05138109705,
+            "days": 504,
+            "exposure": 0.5247590279,
+            "fees_paid": 806.6382301,
+            "max_drawdown": -0.1075230427,
+            "round_trips": 156,
+            "sharpe": 0.4520009891,
+            "slippage_paid": 4033.165056,
+            "total_return": 0.1054022112,
+            "trades": 389,
+            "turnover": 80.06493522,
+            "volatility": 0.1293036147
+          },
+          "params": {
+            "entry_z": 1.0,
+            "lookback": 10
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.09909245178,
+            "days": 504,
+            "exposure": 0.4192176345,
+            "fees_paid": 613.4243193,
+            "max_drawdown": -0.08971886015,
+            "round_trips": 117,
+            "sharpe": 0.8497377575,
+            "slippage_paid": 3067.096114,
+            "total_return": 0.2080042176,
+            "trades": 284,
+            "turnover": 60.13243748,
+            "volatility": 0.1196192459
+          },
+          "params": {
+            "entry_z": 1.5,
+            "lookback": 10
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.06687908804,
+            "days": 504,
+            "exposure": 0.2015055746,
+            "fees_paid": 278.416178,
+            "max_drawdown": -0.07831628961,
+            "round_trips": 53,
+            "sharpe": 0.8581576036,
+            "slippage_paid": 1392.07238,
+            "total_return": 0.1382309885,
+            "trades": 121,
+            "turnover": 27.14403797,
+            "volatility": 0.07907738807
+          },
+          "params": {
+            "entry_z": 2.0,
+            "lookback": 10
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.04542286517,
+            "days": 504,
+            "exposure": 0.5253227558,
+            "fees_paid": 485.1616189,
+            "max_drawdown": -0.08759156078,
+            "round_trips": 91,
+            "sharpe": 0.392562256,
+            "slippage_paid": 2425.774156,
+            "total_return": 0.09290896701,
+            "trades": 266,
+            "turnover": 48.42061393,
+            "volatility": 0.1370214437
+          },
+          "params": {
+            "entry_z": 1.0,
+            "lookback": 20
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.04736013947,
+            "days": 504,
+            "exposure": 0.4501269189,
+            "fees_paid": 373.3384891,
+            "max_drawdown": -0.08791899869,
+            "round_trips": 71,
+            "sharpe": 0.4196130222,
+            "slippage_paid": 1866.664538,
+            "total_return": 0.09696326175,
+            "trades": 181,
+            "turnover": 37.16332737,
+            "volatility": 0.1305558014
+          },
+          "params": {
+            "entry_z": 1.5,
+            "lookback": 20
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.03787272107,
+            "days": 504,
+            "exposure": 0.3071648184,
+            "fees_paid": 227.4983845,
+            "max_drawdown": -0.09724381986,
+            "round_trips": 43,
+            "sharpe": 0.4255477789,
+            "slippage_paid": 1137.469457,
+            "total_return": 0.07717978515,
+            "trades": 108,
+            "turnover": 22.83169167,
+            "volatility": 0.09880457599
+          },
+          "params": {
+            "entry_z": 2.0,
+            "lookback": 20
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.08379950867,
+            "days": 504,
+            "exposure": 0.5249524397,
+            "fees_paid": 296.8353631,
+            "max_drawdown": -0.1177445909,
+            "round_trips": 54,
+            "sharpe": 0.6590790207,
+            "slippage_paid": 1484.145074,
+            "total_return": 0.174621375,
+            "trades": 155,
+            "turnover": 29.23071001,
+            "volatility": 0.1361573181
+          },
+          "params": {
+            "entry_z": 1.0,
+            "lookback": 40
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.1257053948,
+            "days": 504,
+            "exposure": 0.4412312123,
+            "fees_paid": 233.6226045,
+            "max_drawdown": -0.1159768194,
+            "round_trips": 42,
+            "sharpe": 1.009056227,
+            "slippage_paid": 1168.089136,
+            "total_return": 0.2672126358,
+            "trades": 117,
+            "turnover": 22.8829603,
+            "volatility": 0.1251096542
+          },
+          "params": {
+            "entry_z": 1.5,
+            "lookback": 40
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.04720167488,
+            "days": 504,
+            "exposure": 0.3184873601,
+            "fees_paid": 141.9392689,
+            "max_drawdown": -0.09726010915,
+            "round_trips": 26,
+            "sharpe": 0.4690204406,
+            "slippage_paid": 709.6809548,
+            "total_return": 0.09663134786,
+            "trades": 68,
+            "turnover": 14.15569585,
+            "volatility": 0.1115962748
+          },
+          "params": {
+            "entry_z": 2.0,
+            "lookback": 40
+          }
+        }
+      ],
+      "frozen_params": {
+        "entry_z": 2.0,
+        "lookback": 40
+      },
+      "grid_size": 9,
+      "stability": 0.4444444444,
+      "tolerance": 0.5,
+      "within_tolerance": 4
+    },
+    "trend": {
+      "best_oos_sharpe": 1.512108297,
+      "chosen_rank": 1,
+      "combos": [
+        {
+          "metrics": {
+            "cagr": 0.2554644423,
+            "days": 504,
+            "exposure": 0.7901546377,
+            "fees_paid": 246.3534559,
+            "max_drawdown": -0.09867413812,
+            "round_trips": 38,
+            "sharpe": 1.408641911,
+            "slippage_paid": 1231.68944,
+            "total_return": 0.576190966,
+            "trades": 208,
+            "turnover": 23.514701,
+            "volatility": 0.1720464514
+          },
+          "params": {
+            "fast": 10,
+            "slow": 50
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.2570266232,
+            "days": 504,
+            "exposure": 0.8533701347,
+            "fees_paid": 193.5585987,
+            "max_drawdown": -0.1103076573,
+            "round_trips": 27,
+            "sharpe": 1.43033086,
+            "slippage_paid": 967.7077817,
+            "total_return": 0.5801159315,
+            "trades": 168,
+            "turnover": 18.54285563,
+            "volatility": 0.1700646046
+          },
+          "params": {
+            "fast": 10,
+            "slow": 100
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.2652755958,
+            "days": 504,
+            "exposure": 0.9636207603,
+            "fees_paid": 157.4464942,
+            "max_drawdown": -0.1091207455,
+            "round_trips": 18,
+            "sharpe": 1.392796743,
+            "slippage_paid": 787.1343374,
+            "total_return": 0.6009223333,
+            "trades": 151,
+            "turnover": 15.21556822,
+            "volatility": 0.1806794642
+          },
+          "params": {
+            "fast": 10,
+            "slow": 200
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.1694648879,
+            "days": 504,
+            "exposure": 0.7796356473,
+            "fees_paid": 221.7455549,
+            "max_drawdown": -0.2022274003,
+            "round_trips": 34,
+            "sharpe": 1.014997844,
+            "slippage_paid": 1108.655864,
+            "total_return": 0.3676481239,
+            "trades": 181,
+            "turnover": 21.5236315,
+            "volatility": 0.16815189
+          },
+          "params": {
+            "fast": 20,
+            "slow": 50
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.1105150297,
+            "days": 504,
+            "exposure": 0.8649613083,
+            "fees_paid": 155.7617385,
+            "max_drawdown": -0.2217857022,
+            "round_trips": 22,
+            "sharpe": 0.708498284,
+            "slippage_paid": 778.7286974,
+            "total_return": 0.2332436313,
+            "trades": 138,
+            "turnover": 15.39942706,
+            "volatility": 0.1677715002
+          },
+          "params": {
+            "fast": 20,
+            "slow": 100
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.2674967099,
+            "days": 504,
+            "exposure": 0.9582765509,
+            "fees_paid": 133.7086754,
+            "max_drawdown": -0.1089475262,
+            "round_trips": 14,
+            "sharpe": 1.400454003,
+            "slippage_paid": 668.4452829,
+            "total_return": 0.6065479095,
+            "trades": 119,
+            "turnover": 12.914865,
+            "volatility": 0.1809871902
+          },
+          "params": {
+            "fast": 20,
+            "slow": 200
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.1664757984,
+            "days": 504,
+            "exposure": 0.7779975318,
+            "fees_paid": 273.1558393,
+            "max_drawdown": -0.1297307425,
+            "round_trips": 43,
+            "sharpe": 1.019535106,
+            "slippage_paid": 1365.726359,
+            "total_return": 0.3606657882,
+            "trades": 226,
+            "turnover": 26.47737172,
+            "volatility": 0.1642510706
+          },
+          "params": {
+            "fast": 40,
+            "slow": 50
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.1117813161,
+            "days": 504,
+            "exposure": 0.8769522675,
+            "fees_paid": 160.7745936,
+            "max_drawdown": -0.1373266448,
+            "round_trips": 22,
+            "sharpe": 0.710461405,
+            "slippage_paid": 803.8064034,
+            "total_return": 0.2360576947,
+            "trades": 139,
+            "turnover": 15.6354293,
+            "volatility": 0.1692550168
+          },
+          "params": {
+            "fast": 40,
+            "slow": 100
+          }
+        },
+        {
+          "metrics": {
+            "cagr": 0.2874078047,
+            "days": 504,
+            "exposure": 0.9648610237,
+            "fees_paid": 105.0817759,
+            "max_drawdown": -0.1052631585,
+            "round_trips": 10,
+            "sharpe": 1.512108297,
+            "slippage_paid": 525.3170612,
+            "total_return": 0.6574188557,
+            "trades": 92,
+            "turnover": 10.24964047,
+            "volatility": 0.1775342487
+          },
+          "params": {
+            "fast": 40,
+            "slow": 200
+          }
+        }
+      ],
+      "frozen_params": {
+        "fast": 40,
+        "slow": 200
+      },
+      "grid_size": 9,
+      "stability": 0.7777777778,
+      "tolerance": 0.5,
+      "within_tolerance": 7
+    }
+  }
+}
